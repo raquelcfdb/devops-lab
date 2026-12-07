@@ -7,3 +7,5 @@ The [profile badge](../assets/logos/golang-calgary-profile.png) includes a blue 
 Give event posts a clear identity and vary composition across Feed and Stories. Community posts benefit from candid photos and natural footage. Education needs clean text and generous code space. Humor can be informal and lightly branded. Partner acknowledgments use a quieter institutional style.
 
 For the third edition of AI with Go, Improving hosted and PMI Southern Alberta sponsored. Verify the roles for each new event. Use supplied official marks and remove the three pale-blue decoration strokes from the Improving thank-you layout. Preserve the real venue photograph. If a mark is missing or unusable, acknowledge the organization by name or ask for its approved file. See the [asset catalog](../assets/README.md).
+
+Never fabricate, redraw or ask image generation to recreate a replacement Golang Calgary logo. When used, compare the placed mark with the supplied original after final export. An independent mascot illustration is not an official logo. All visible audience-facing text must be English.

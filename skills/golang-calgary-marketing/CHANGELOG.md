@@ -1,5 +1,13 @@
 # Version history
 
+## 1.3.0 · 2026-12-07 (America/Edmonton)
+
+- Incorporated the user-approved December 7 manual-test learnings and mandatory execution rules; preserved existing editorial strategy, calendar, research, original assets and visual precedents. Intermediate 1.1/1.2 repository releases are not asserted.
+- Added independent sequential generation, English-only public content, exact PNG dimensions, canvas and logo validation, regeneration gates, descriptive filenames, independent Gmail attachments and confirmed-send requirements.
+- Recorded the reported Gmail test and its unverified dimensions/logo limitations; added regression review scenarios.
+- Updated SKILL.md, README.md, this CHANGELOG, references/{image-generation,email-delivery,brand-guidelines,quality-checklist,automation-integration}.md and examples/{approved/manual-test-2026-12-07,rejected/regression-cases}.md.
+- Integration evidence and publication limitations are recorded in automation-integration.md; no remote publication or successful scheduled consumption is implied.
+
 ## 1.0.1 · 2026-12-07
 
 - Documented Git as the sole editorial source, the hosted content routine's current access gap, and how to verify the commit read by a run.

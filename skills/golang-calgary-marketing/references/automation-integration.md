@@ -1,13 +1,15 @@
 # Daily automation integration
 
-The existing automation is **Golang Calgary — Conteúdo diário**, associated with the “Golang Intagram” chat. Its saved prompt already incorporates v1.0. It is active with a daily schedule configured around 08:00 in America/Edmonton. The first scheduled occurrence follows this package’s creation. Email and attachments depend on capabilities available to that run.
+The DevOps Git repository is the official editorial source. Start at [SKILL.md](../SKILL.md) in the chosen commit and read its linked references and assets from the same revision.
 
-Use [SKILL.md](../SKILL.md) as the maintenance entrypoint. For a local executor with file access, the prompt can open that entrypoint and follow the linked references. For the existing hosted executor, keep the substantive rules inline so every run can operate when the Mac and local assets are unavailable. If an approved asset is inaccessible during a run, follow the fallback in [brand guidelines](brand-guidelines.md). A local file path by itself does not make the source available to the hosted task.
+## Current access
 
-When revising the live prompt, pull the current settings through the automation tool. Update the relevant inline policies from the changed Markdown and keep the existing trigger, chat, delivery addresses and editorial approval flow. Verify the saved prompt and schedule after the update. Avoid creating a duplicate routine. For a dry run, prepare the editorial package in chat and verify links, copy, image exports and delivery capability before relying on a scheduled send.
+The hosted **Golang Calgary — Conteúdo diário** automation is attached to the “Golang Intagram” chat. On 2026-12-07, its saved prompt contained inline editorial rules and its configuration showed no explicit environment with repository access. No run was verified reading the Git skill. The inline text is a legacy fallback whose alignment with the current commit is unverified. The local checkout can be ahead of the remote because maintenance does not push.
 
-## Inline addition for the next prompt revision
+## Connect and verify
 
-Use this paragraph alongside the existing v1.0 instructions and account details.
+1. Use a local executor with authorized read access to the DevOps checkout, or an already authorized read-only Git connection to the intended remote branch. Publish local commits to that branch only with separate authorization. Keep the routine's schedule, chat, Gmail account and human editorial approval flow.
+2. In a dry run, record the resolved commit SHA and read `skills/golang-calgary-marketing/SKILL.md` and a linked reference from that exact revision. Confirm the reported SHA and content against Git. Test asset access separately where the run needs original logos or images.
+3. After the read succeeds, replace the embedded editorial copy with a short instruction to read the Git skill on each run. Keep schedule and delivery settings in the automation. If the read fails, report the unavailable revision and follow the chat delivery fallback in [email delivery](email-delivery.md).
 
-> Ao planejar a pauta, confira as publicações recentes e mantenha o mix de dezembro como orientação, com comunidade e networking (30%), educação (20%), humor (20%), eventos e retrospectivas (15%), engajamento (10%) e parceiros (5%). Use os Insights disponíveis na revisão de segunda-feira. Em fotos de grupo, preserve o quadro completo com margens. Em Stories de countdown, reserve espaço para o sticker retangular. Use Improving como host e PMI Southern Alberta como sponsor somente na terceira edição de AI with Go ou quando esses papéis forem confirmados para a nova edição. Em versões para LinkedIn, adapte o CTA ao canal. Registre o objetivo do conteúdo e deixe claras as limitações de arquivos, fontes e entrega.
+If the hosted executor cannot read Git directly, a future authorized integration can generate a read-only snapshot from a chosen commit and label it with that SHA. Verify the snapshot against the source before use. Apply editorial corrections in Git and regenerate the snapshot from it. Maintenance reports a sync only after it verifies which revision the content run actually consumed.

@@ -2,10 +2,10 @@
 name: golang-calgary-marketing
 description: Plan and prepare Instagram content for Golang Calgary, including original developer humor, verified Go education, meetup coverage, partner Stories, editorial calendars, and daily content packages.
 metadata:
-  version: "1.0"
+  version: "1.0.1"
 ---
 
-# Golang Calgary Marketing v1.0
+# Golang Calgary Marketing v1.0.1
 
 Grow Calgary’s Go community between meetups with accessible technical content, original humor and real community coverage. Write audience-facing copy in natural English and give Raquel workflow notes in Portuguese.
 
